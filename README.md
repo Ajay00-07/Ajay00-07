@@ -11,7 +11,7 @@ Exploring data structures and practicing on coding platforms
 
 # 🌐 Socials:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ajay-kumar-r-540923369)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)] (https://linkedin.com/in/ajay-kumar-r-540923369)
 
 ---
 
