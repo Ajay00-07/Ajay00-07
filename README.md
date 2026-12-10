@@ -28,14 +28,7 @@ Exploring data structures and practicing on coding platforms
 ---
 
 ## 📊 GitHub Stats:
-<p align="left">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ajay00-07&show_icons=true&theme=radical&hide_border=true" alt="Ajay's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ajay00-07&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165" />
-</p>
 
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=Ajay00-07&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
 
 ---
 
